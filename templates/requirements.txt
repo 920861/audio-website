@@ -1,0 +1,4 @@
+flask
+gtts
+PyPDF2
+gunicorn
